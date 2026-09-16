@@ -189,7 +189,7 @@
 &kp ESC    &autoShift LS(Q) Q  &autoShift LS(W) W  &autoShift LS(E) E  &autoShift LS(R) R  &autoShift LS(T) T                     &autoShift LS(Y) Y  &autoShift LS(U) U  &autoShift LS(I) I          &autoShift LS(O) O            &autoShift LS(SEMICOLON) SEMICOLON  &autoShift LS(BSLH) BSLH
 &kp TAB    &autoShift LS(A) A  &autoShift LS(S) S  &autoShift LS(D) D  &autoShift LS(F) F  &autoShift LS(G) G                     &autoShift LS(H) H  &autoShift LS(J) J  &autoShift LS(K) K          &autoShift LS(L) L            &autoShift LS(P) P                  &kp BACKSPACE
 &kp LALT   &autoShift LS(Z) Z  &autoShift LS(X) X  &autoShift LS(C) C  &autoShift LS(V) V  &autoShift LS(B) B  &kp K_MUTE  &none  &autoShift LS(N) N  &autoShift LS(M) M  &autoShift LS(COMMA) COMMA  &autoShift LS(PERIOD) PERIOD  &autoShift LS(SLASH) SLASH          &autoShift LS(SQT) SQT
-&kp LSHFT  &kp PAGE_UP         &kp PAGE_DOWN       &kp LCTRL           &lt 2 SPACE         &kp LEFT_WIN                           &lt 2 RIGHT_ALT     &mo 3               &mo 5                       &kp PAGE_UP                   &kp PAGE_DOWN                       &kp ENTER
+&kp LSHFT  &kp PAGE_UP         &kp PAGE_DOWN       &kp LCTRL           &lt 2 SPACE         &kp LEFT_WIN                           &lt 2 RIGHT_ALT     &mo 3               &mo 5                       &kp LCTRL                     &kp LEFT_SHIFT                      &kp ENTER
             >;
 
             sensor-bindings =
@@ -200,10 +200,10 @@
         autooffLayer {
             display-name = "Base";
             bindings = <
-&kp ESC    &kp Q        &kp W          &kp E      &kp R        &kp T                       &kp Y            &kp U  &kp I      &kp O        &kp SEMI       &kp BSLH
-&kp TAB    &kp A        &kp S          &kp D      &kp F        &kp G                       &kp H            &kp J  &kp K      &kp L        &kp P          &kp BACKSPACE
-&kp LALT   &kp Z        &kp X          &kp C      &kp V        &kp B         &none  &none  &kp N            &kp M  &kp COMMA  &kp DOT      &kp FSLH       &kp APOS
-&kp LSHFT  &kp PAGE_UP  &kp PAGE_DOWN  &kp LCTRL  &lt 2 SPACE  &kp LEFT_WIN                &lt 2 RIGHT_ALT  &mo 3  &mo 5      &kp PAGE_UP  &kp PAGE_DOWN  &kp ENTER
+&kp ESC    &kp Q        &kp W          &kp E      &kp R        &kp T                       &kp Y            &kp U  &kp I      &kp O      &kp SEMI        &kp BSLH
+&kp TAB    &kp A        &kp S          &kp D      &kp F        &kp G                       &kp H            &kp J  &kp K      &kp L      &kp P           &kp BACKSPACE
+&kp LALT   &kp Z        &kp X          &kp C      &kp V        &kp B         &none  &none  &kp N            &kp M  &kp COMMA  &kp DOT    &kp FSLH        &kp APOS
+&kp LSHFT  &kp PAGE_UP  &kp PAGE_DOWN  &kp LCTRL  &lt 2 SPACE  &kp LEFT_WIN                &lt 2 RIGHT_ALT  &mo 3  &mo 5      &kp LCTRL  &kp LEFT_SHIFT  &kp ENTER
             >;
 
             sensor-bindings =
@@ -217,7 +217,7 @@
 &autoShift TILDE GRAVE  &none      &kp HOME                   &kp UP_ARROW    &kp END          &kp PAGE_UP                    &none  &autoShift LS(N7) N7              &autoShift LS(N8) N8              &autoShift LS(N9) N9              &autoShift LS(N0) N0  &none
 &kp CAPS                &kp EQUAL  &kp LEFT_ARROW             &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp PAGE_DOWN                  &none  &autoShift LS(NUMBER_4) NUMBER_4  &autoShift LS(N5) N5              &autoShift LS(NUMBER_6) NUMBER_6  &none                 &kp DEL
 &trans                  &kp PLUS   &autoShift UNDER KP_MINUS  &kp ASTERISK    &kp SLASH        &none          &trans  &trans  &none  &autoShift LS(NUMBER_1) NUMBER_1  &autoShift LS(NUMBER_2) NUMBER_2  &autoShift LS(NUMBER_3) NUMBER_3  &none                 &none
-&trans                  &none      &none                      &none           &mo 4            &trans                         &mo 4  &autoShift LS(NUMBER_0) NUMBER_0  &kp DOT                           &none                             &none                 &none
+&trans                  &none      &none                      &trans          &mo 4            &trans                         &mo 4  &autoShift LS(NUMBER_0) NUMBER_0  &kp DOT                           &trans                            &trans                &none
             >;
 
             sensor-bindings =
@@ -236,10 +236,10 @@
             //                |      |       |       |      |      |  |      |      |      |       |      |
 
             bindings = <
-&none   &none  &none           &mmv MOVE_UP    &none            &none                  &none  &none     &none         &none  &none  &none
-&none   &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none                  &none  &mkp MB1  &mkp MB2      &none  &none  &none
-&trans  &none  &none           &none           &none            &none  &trans  &trans  &none  &none     &none         &none  &none  &none
-&trans  &none  &none           &none           &none            &none                  &none  &none     &kp NUMBER_2  &none  &none  &none
+&none   &none  &none           &mmv MOVE_UP    &none            &none                   &none  &none     &none         &none   &none   &none
+&none   &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none                   &none  &mkp MB1  &mkp MB2      &none   &none   &none
+&trans  &none  &none           &none           &none            &none   &trans  &trans  &none  &none     &none         &none   &none   &none
+&trans  &none  &none           &trans          &none            &trans                  &none  &none     &kp NUMBER_2  &trans  &trans  &none
             >;
 
             sensor-bindings =
@@ -268,10 +268,10 @@
         layerF {
             display-name = "Mix";
             bindings = <
-&none  &kp F1  &kp F2            &kp F3          &kp F4                &kp F5                  &kp F6  &kp F7                 &kp F8           &kp F9             &kp F10  &kp F11
-&none  &none   &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &none                   &none   &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE  &kp RIGHT_BRACKET  &none    &kp F12
-&none  &none   &none             &none           &none                 &none   &trans  &trans  &none   &Parentheses           &Braces          &Brackets          &none    &none
-&none  &none   &none             &none           &none                 &none                   &none   &none                  &kp N8           &none              &none    &none
+&none           &kp F1  &kp F2            &kp F3          &kp F4                &kp F5                  &kp F6  &kp F7                 &kp F8           &kp F9             &kp F10         &kp F11
+&none           &none   &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &none                   &none   &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE  &kp RIGHT_BRACKET  &none           &kp F12
+&kp LEFT_ALT    &none   &none             &none           &none                 &none   &trans  &trans  &none   &Parentheses           &Braces          &Brackets          &none           &none
+&kp LEFT_SHIFT  &none   &none             &kp LCTRL       &none                 &none                   &none   &none                  &kp N8           &kp LCTRL          &kp LEFT_SHIFT  &none
             >;
 
             sensor-bindings =
