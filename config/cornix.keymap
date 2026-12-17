@@ -158,8 +158,6 @@
 
     conditional_layers { compatible = "zmk,conditional-layers"; };
 
-    combos { compatible = "zmk,combos"; };
-
     macros {
         Braces: Braces {
             compatible = "zmk,behavior-macro";
